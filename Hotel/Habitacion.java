@@ -1,5 +1,9 @@
 package Hotel;
 
+/**
+ * @author david
+ * @version 1.0
+ */
 public class Habitacion {
 
     private String tipo;
